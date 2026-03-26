@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "PicMark",
+  "version": "1.0",
+  "description": "Professional image annotation and privacy blur tool.",
+  "action": {
+    "default_title": "Open PicMark"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["tabs", "activeTab", "storage"],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}
