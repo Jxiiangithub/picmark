@@ -2,9 +2,9 @@
 
 <div align="center">
 
-![PicMark Banner](https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6)
-
 **专业、高效的图像标注与隐私脱敏工具**
+
+> 🦄 这是一个 VibeCoding 项目 - 由 AI 辅助生成代码，人类负责审美和需求
 
 [English](./README_EN.md) · [简体中文](./README.md)
 
