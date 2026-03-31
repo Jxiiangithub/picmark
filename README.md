@@ -4,9 +4,7 @@
 
 **专业、高效的图像标注与隐私脱敏工具**
 
-> 🦄 这是一个 VibeCoding 项目 - 由 AI 辅助生成代码，人类负责审美和需求
-
-[English](./README_EN.md) · [简体中文](./README.md)
+ 🦄 这是一个 VibeCoding 项目
 
 </div>
 
